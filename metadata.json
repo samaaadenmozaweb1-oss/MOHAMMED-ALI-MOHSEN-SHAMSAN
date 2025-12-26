@@ -1,0 +1,8 @@
+{
+  "name": "ProTrack - Performance Management System",
+  "description": "A professional productivity and performance tracking system for admins, supervisors, and workers with multi-language support and AI-driven insights.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
